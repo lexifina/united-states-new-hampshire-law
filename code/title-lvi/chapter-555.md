@@ -1,0 +1,23 @@
+## TITLE LVI PROBATE COURTS AND DECEDENTS' ESTATES
+
+### Chapter 555 EMBEZZLEMENTS
+
+#### Section 555:1
+
+Source. RS 160:1. CS 169:1. GS 178:1. GL 197:1. PS 190:1. PL 301:1. RL 354:1.
+
+#### Section 555:2
+
+Source. RS 160:1. CS 169:1. GS 178:1. GL 197:1. PS 190:1. PL 301:2. RL 354:2.
+
+#### Section 555:3
+
+Source. GS 178:2. GL 197:2. PS 190:2. PL 301:3. RL 354:3.
+
+#### Section 555:4
+
+Source. RS 160:2. CS 169:2. GS 178:3. GL 197:3. PS 190:3. PL 301:4. RL 354:4. RSA 555:4. 1992, 284:70, eff. Jan. 1, 1993.
+
+#### Section 555:5
+
+Source. RS 160:3. CS 169:3. GS 178:4. GL 197:4. PS 190:4. PL 301:5. RL 354:5.
