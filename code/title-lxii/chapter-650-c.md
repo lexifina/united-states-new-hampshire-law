@@ -1,0 +1,7 @@
+## TITLE LXII CRIMINAL CODE
+
+### Chapter 650-C NEGLIGENT STORAGE OF FIREARMS
+
+#### Section 650-C:1
+
+Source. 2000, 267:1, eff. Jan. 1, 2001.
