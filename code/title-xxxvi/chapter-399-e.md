@@ -1,0 +1,7 @@
+## TITLE XXXVI PAWNBROKERS AND MONEYLENDERS
+
+### Chapter 399-E LOAN SCAM OPERATORS
+
+#### Section 399-E:1
+
+Source. 1988, 46:1, eff. May 30, 1988.
