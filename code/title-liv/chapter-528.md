@@ -1,0 +1,95 @@
+## TITLE LIV EXECUTIONS, LEVIES, BAIL, AND THE RELIEF OF POOR DEBTORS
+
+### Chapter 528 LEVY OF EXECUTIONS ON PERSONAL PROPERTY
+
+#### Section 528:1
+
+Source. RS 194:2. CS 207:2. GS 217:1. GL 236:1. PS 232:1. PL 344:1. RL 400:1.
+
+#### Section 528:2
+
+Source. RS 194:3. CS 207:3. GS 217:2. GL 236:2. PS 232:2. PL 344:2. RL 400:2. RSA 528:2. 1977, 299:2. 1983, 230:16, eff. Aug. 17, 1983.
+
+#### Section 528:3
+
+Source. RS 194:7. CS 207:7. GS 217:6. GL 236:6. PS 232:6. PL 344:3. RL 400:3.
+
+#### Section 528:4
+
+Source. RS 194:8. CS 207:8. GS 217:7. GL 236:7. PS 232:7. PL 344:4. RL 400:4. RSA 528:4. 1977, 299:3. 1983, 230:17, eff. Aug. 17, 1983.
+
+#### Section 528:5
+
+Source. RS 194:9. CS 207:9. GS 217:8. GL 236:8. PS 232:8. PL 344:5. RL 400:5.
+
+#### Section 528:6
+
+Source. RS 194:10. CS 207:10. GS 217:9. GL 236:9. PS 232:9. PL 344:6. RL 400:6.
+
+#### Section 528:7
+
+Source. RS 194:11. CS 207:11. GS 217:10. GL 236:10. PS 232:10. PL 344:7. RL 400:7.
+
+### Encumbered Goods
+
+#### Section 528:8
+
+Source. RS 194:4. CS 207:4. GS 217:3. GL 236:3. PS 232:3. PL 344:8. RL 400:8. RSA 528:8. 1977, 299:4, eff. Aug. 26, 1977.
+
+#### Section 528:9
+
+Source. RS 194:5. CS 207:5. GS 217:4. GL 236:4. PS 232:4. PL 344:9. RL 400:9. RSA 528:9. 1977, 299:5, eff. Aug. 26, 1977.
+
+#### Section 528:10
+
+Source. RS 194:6. CS 207:6. GS 217:5. GL 236:5. PS 232:5. PL 344:10. RL 400:10.
+
+### Levy on Pews
+
+#### Section 528:11
+
+Source. RS 194:12. CS 207:12. GS 217:11. GL 236:11. PS 232:11. PL 344:11. RL 400:11.
+
+### Levy on Franchise to Take Tolls
+
+#### Section 528:12
+
+Source. RS 194:13. CS 207:13. GS 217:12. GL 236:12. PS 232:12. PL 344:12. RL 400:12.
+
+#### Section 528:13
+
+Source. RS 194:14. CS 207:14. GS 217:13. GL 236:13. PS 232:13. PL 344:13. RL 400:13.
+
+#### Section 528:14
+
+Source. RS 194:15. CS 207:15. GS 217:14. GL 236:14. PS 232:14. PL 344:14. RL 400:14.
+
+### Levy on Corporate Shares
+
+#### Section 528:15
+
+Source. RS 194:16. CS 207:16. GS 217:15. GL 224:13. PS 232:15. PL 344:15. RL 400:15.
+
+#### Section 528:16
+
+Source. RS 194:17. CS 207:17. GS 217:16. GL 236:16. PS 232:16. PL 344:16. RL 400:16.
+
+#### Section 528:17
+
+Source. RS 194:18. CS 207:18. GS 217:17. GL 236:17. PS 232:17. PL 344:17. RL 400:17.
+
+#### Section 528:18
+
+Source. RS 194:19. CS 207:19. GS 217:18. GL 236:18. PS 232:18. PL 344:18. RL 400:18.
+
+#### Section 528:19
+
+Source. RS 194:19. CS 207:19. GS 217:18. GL 236:18. PS 232:18. PL 344:19. RL 400:19.
+
+#### Section 528:20
+
+Source. RS 194:20. CS 207:20. GS 217:19. GL 236:19. PS 232:19. PL 344:20. RL 400:20.
+
+#### Section 528:21
+
+Source. RS 194:21. CS 207:21. GS 217:20. GL 236:20. PS 232:20. PL 344:21. RL 400:21.
