@@ -1,0 +1,15 @@
+## TITLE XV EDUCATION
+
+### Chapter 200-L INTERSTATE AGREEMENT ON QUALIFICATION OF EDUCATIONAL PERSONNEL (NORTHEASTERN STATES)
+
+#### Section 200-L:1
+
+Source. 1990, 42:1, eff. May 22, 1990.
+
+#### Section 200-L:2
+
+Source. 1990, 42:1, eff. May 22, 1990.
+
+#### Section 200-L:3
+
+Source. 1990, 42:1, eff. May 22, 1990.
