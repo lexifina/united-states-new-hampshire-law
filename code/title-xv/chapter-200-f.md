@@ -1,0 +1,9 @@
+## TITLE XV EDUCATION
+
+### Chapter 200-F NEW HAMPSHIRE-MAINE INTERSTATE SCHOOL COMPACT
+
+#### Section 200-F:1
+
+ | Yes ( ) | No ( )
+
+Source. 1969, 250:1. 1973, 544:8. 1994, 158:16. 2003, 150:9, eff. Jan. 1, 2004.
