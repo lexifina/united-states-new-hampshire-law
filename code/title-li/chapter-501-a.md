@@ -1,0 +1,9 @@
+## TITLE LI COURTS
+
+### Chapter 501-A FEES FOR JUSTICES OF THE PEACE AND MUNICIPAL COURT CLERKS
+
+#### Section 501-A:1
+
+Source. 1957, 244:1. 1967, 244:1. 1990, 16:1, eff. May 12, 1990.
+
+#### Section 501-A:2
