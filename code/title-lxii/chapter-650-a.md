@@ -1,0 +1,7 @@
+## TITLE LXII CRIMINAL CODE
+
+### Chapter 650-A FELONIOUS USE OF FIREARMS
+
+#### Section 650-A:1
+
+Source. 1977, 403:1, eff. Sept. 3, 1977.
