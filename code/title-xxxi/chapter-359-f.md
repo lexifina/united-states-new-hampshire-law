@@ -1,0 +1,11 @@
+## TITLE XXXI TRADE AND COMMERCE
+
+### Chapter 359-F MANUFACTURER'S RIGHT TO INDEMNIFICATION FROM PURCHASER OR LESSEE
+
+#### Section 359-F:1
+
+Source. 1993, 257:1, eff. Jan. 1, 1994.
+
+#### Section 359-F:2
+
+Source. 1993, 257:1, eff. Jan. 1, 1994.
