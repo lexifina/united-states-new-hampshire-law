@@ -1,0 +1,9 @@
+## TITLE XV EDUCATION
+
+### Chapter 200-B NEW HAMPSHIRE-VERMONT INTERSTATE SCHOOL COMPACT
+
+#### Section 200-B:1
+
+ | Yes ( ) | No ( )
+
+Source. 1967, 356:1. 1973, 544:8. 1977, 396:1-3. 2001, 292:3. 2003, 150:8, eff. Jan. 1, 2004.
