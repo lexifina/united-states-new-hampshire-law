@@ -1,0 +1,7 @@
+## TITLE XXXI TRADE AND COMMERCE
+
+### Chapter 358-M MERCHANT'S CHECK ACCEPTANCE POLICIES
+
+#### Section 358-M:1
+
+Source. 1991, 65:1, eff. Jan. 1, 1992.
