@@ -1,0 +1,11 @@
+## TITLE XXXI TRADE AND COMMERCE
+
+### Chapter 336 INTEREST
+
+#### Section 336:1
+
+Source. RS 190:2. CS 203:2. GS 213:2. GL 232:2. PS 203:1. 1921, 121:1. PL 313:1. RL 367:1. RSA 336:1. 1981, 348:1. 1995, 242:1. 1997, 193:4. 2001, 160:2, eff. Sept. 1, 2001.
+
+#### Section 336:2
+
+Source. 1981, 348:1, eff. Aug. 16, 1981.
