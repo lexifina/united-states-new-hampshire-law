@@ -1,0 +1,7 @@
+## TITLE XXXI TRADE AND COMMERCE
+
+### Chapter 351-A VIDEOTAPE RENTAL AND SALES RECORDS
+
+#### Section 351-A:1
+
+Source. 1990, 134:2, eff. June 18, 1990.
