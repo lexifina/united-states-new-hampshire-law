@@ -1,0 +1,93 @@
+## TITLE XLVII BOUNDARIES, FENCES AND COMMON FIELDS
+
+### Chapter 473 DIVISION FENCES AND THEIR MAINTENANCE
+
+#### Section 473:1
+
+Source. RS 136:1. CS 142:1. GS 128:1. GL 142:1. PS 143:1. PL 219:1. RL 269:1.
+
+#### Section 473:2
+
+Source. RS 136:2. CS 142:2. GS 128:2. GL 142:2. PS 143:2. PL 219:2. RL 269:2.
+
+#### Section 473:3
+
+Source. 1862, 2614. GS 128:3. GL 142:3. PS 143:3. PL 219:3. RL 269:3.
+
+#### Section 473:4
+
+Source. RS 136:3. CS 142:3. GS 128:4. GL 142:4. PS 143:4. PL 219:4. RL 269:4.
+
+#### Section 473:5
+
+Source. RS 136:4. CS 142:4. GS 128:5. GL 142:5. PS 143:5. PL 219:5. RL 269:5. RSA 473:5. 1967, 78:1, eff. June 26, 1967.
+
+#### Section 473:6
+
+Source. RS 136:5. CS 142:5. GS 128:6. GL 142:6. PS 143:6. PL 219:6. RL 269:6.
+
+#### Section 473:7
+
+Source. 1881, 35:1. PS 143:8. PL 219:7. RL 269:7.
+
+#### Section 473:8
+
+Source. 1881, 35:1. PS 143:9. PL 219:8. RL 269:8.
+
+#### Section 473:9
+
+Source. RS 136:7. CS 142:7. GS 128:8. GL 142:8. PS 143:10. PL 219:9. RL 269:9.
+
+#### Section 473:10
+
+Source. RS 136:8. CS 142:8. GS 128:9. GL 142:9. PS 143:11. PL 219:10. RL 269:10.
+
+#### Section 473:11
+
+Source. RS 136:9. CS 142:9. GS 128:10. GL 142:10. PS 143:12. PL 219:11. RL 269:11.
+
+#### Section 473:12
+
+Source. RS 136:9. CS 142:9. GS 128:10. GL 142:10. PS 143:12. PL 219:12. RL 269:12.
+
+#### Section 473:13
+
+Source. RS 136:10. CS 142:10. GS 128:11. GL 142:11. PS 143:13. PL 219:13. RL 269:13.
+
+#### Section 473:14
+
+Source. RS 136:11. CS 142:11. GS 128:12. GL 142:12. PS 143:14. PL 219:14. RL 269:14.
+
+#### Section 473:15
+
+Source. RS 136:12. CS 142:12. GS 128:13. GL 142:13. PS 143:15. PL 219:15. RL 269:15.
+
+#### Section 473:16
+
+Source. RS 136:18. CS 142:18. GS 128:19. GL 142:19. PS 143:16. PL 219:16. RL 269:16.
+
+### Procedure Before Fence-Viewers, and Their Fees
+
+#### Section 473:17
+
+Source. RS 136:15. CS 142:15. GS 128:16. GL 142:16. PS 143:17. PL 219:17. RL 269:17.
+
+#### Section 473:18
+
+Source. RS 136:13. CS 142:13. GS 128:14. GL 142:14. PS 143:18. PL 219:18. RL 269:18.
+
+#### Section 473:19
+
+Source. RS 136:16. CS 142:16. GS 128:17. GL 142:17. PS 143:19. PL 219:19. RL 269:19.
+
+#### Section 473:20
+
+Source. RS 136:17. CS 142:17. GS 128:18. GL 142:18. PS 143:20. PL 219:20. RL 269:20.
+
+#### Section 473:21
+
+Source. RS 136:19. CS 142:19. GS 128:20. GL 142:20. PS 143:21. PL 219:21. RL 269:21. RSA 473:21. 1973, 531:133, eff. Oct. 31, 1973.
+
+#### Section 473:22
+
+Source. RS 136:14. CS 142:14. 1858, 2106:1. GS 128:15. 1873, 1:1. GL 142:15. PS 143:22. PL 219:22. RL 269:22.
