@@ -1,0 +1,23 @@
+## TITLE XXXII CHATTEL MORTGAGES
+
+### Chapter 360 CHATTEL MORTGAGES
+
+#### Section 360:1 to 360:20
+
+#### Section 360:21
+
+Source. RS 132:8. CS 138:11. GS 123:13. GL 137:13. PS 140:13. PL 216:17. 1935, 41:4. RL 262:19.
+
+#### Section 360:22
+
+Source. RS 132:9. CS 138:12. GS 123:14. GL 137:14. PS 140:14. PL 216:18. RL 262:20.
+
+#### Section 360:23
+
+Source. RS 132:10. CS 138:13. GS 123:15. GL 137:15. PS 140:15. PL 216:19. RL 262:21. RSA 360:23. 1955, 175:5. 1973, 528:254, eff. Oct. 31, 1973 at 11:59 p.m.
+
+#### Section 360:24
+
+Source. 1889, 51:1. PS 140:16. PL 216:20. RL 262:22. RSA 360:24. 1973, 528:255, eff. Oct. 31, 1973 at 11:59 p.m.
+
+#### Section 360:25 to 360:30
