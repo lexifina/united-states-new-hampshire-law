@@ -1,0 +1,15 @@
+## TITLE XLII NOTARIES, COMMISSIONERS, JUSTICES OF THE PEACE, AND ACKNOWLEDGMENTS
+
+### Chapter 455-A JUSTICES OF THE PEACE
+
+#### Section 455-A:1
+
+Source. 1988, 121:10, eff. Oct. 1, 1988.
+
+#### Section 455-A:2
+
+Source. 1988, 121:10. 1997, 102:2. 2005, 118:12, eff. Jan. 1, 2006.
+
+#### Section 455-A:3
+
+Source. 1988, 121:10. 1999, 153:1, eff. Jan. 1, 2000.
