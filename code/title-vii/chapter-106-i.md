@@ -1,0 +1,11 @@
+## TITLE VII SHERIFFS, CONSTABLES, AND POLICE OFFICERS
+
+### Chapter 106-I RESPONSES TO INCIDENTS IN OTHER JURISDICTIONS
+
+#### Section 106-I:1
+
+Source. 2003, 252:1, eff. July 14, 2003.
+
+#### Section 106-I:2
+
+Source. 2006, 280:1, eff. Aug. 14, 2006.
