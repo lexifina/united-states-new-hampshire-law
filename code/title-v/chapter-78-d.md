@@ -1,0 +1,15 @@
+## TITLE V TAXATION
+
+### Chapter 78-D PROTECTION OF PRIVATE CUSTOMER INFORMATION IN CONNECTION WITH RETAIL PURCHASE TRANSACTIONS
+
+#### Section 78-D:1
+
+Source. 2009, 169:1, eff. July 9, 2009.
+
+#### Section 78-D:2
+
+Source. 2009, 169:1, eff. July 9, 2009.
+
+#### Section 78-D:3
+
+Source. 2009, 169:1, eff. July 9, 2009.
