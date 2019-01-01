@@ -1,0 +1,11 @@
+## TITLE LIX PROCEEDINGS IN CRIMINAL CASES
+
+### Chapter 595-C EYEWITNESS IDENTIFICATION POLICY
+
+#### Section 595-C:1
+
+Source. 2018, 347:1, eff. Jan. 1, 2019.
+
+#### Section 595-C:2
+
+Source. 2018, 347:1, eff. Jan. 1, 2019.
