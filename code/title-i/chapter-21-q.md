@@ -1,0 +1,7 @@
+## TITLE I THE STATE AND ITS GOVERNMENT
+
+### Chapter 21-Q STATE PROMOTIONAL INITIATIVES
+
+#### Section 21-Q:1
+
+Source. 2005, 66:2, eff. July 22, 2005. 2017, 156:30, eff. July 1, 2017. 2019, 53:2, eff. Aug. 4, 2019.
