@@ -1,0 +1,7 @@
+## TITLE I THE STATE AND ITS GOVERNMENT
+
+### Chapter 12-F WEATHER MODIFICATION EXPERIMENTATION
+
+#### Section 12-F:1
+
+Source. 1985, 72:2, eff. July 1, 1985. 2021, 34:1, eff. July 16, 2021.
