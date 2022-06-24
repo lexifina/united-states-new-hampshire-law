@@ -1,0 +1,15 @@
+## TITLE XII PUBLIC SAFETY AND WELFARE
+
+### Chapter 159-E PRESIDENTIAL EXECUTIVE ORDERS AND STATUTORY LAW RELATING TO THE RIGHT TO KEEP AND BEAR ARMS
+
+#### Section 159-E:1
+
+Source. 2022, 258:1, eff. June 24, 2022.
+
+#### Section 159-E:2
+
+Source. 2022, 258:1, eff. June 24, 2022.
+
+#### Section 159-E:3
+
+Source. 2022, 258:1, eff. June 24, 2022.
