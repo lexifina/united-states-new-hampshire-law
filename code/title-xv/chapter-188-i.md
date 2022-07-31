@@ -1,0 +1,7 @@
+## TITLE XV EDUCATION
+
+### Chapter 188-I SUICIDE PREVENTION IN HIGHER EDUCATION
+
+#### Section 188-I:1
+
+Source. 2022, 344:3, eff. July 31, 2022.
