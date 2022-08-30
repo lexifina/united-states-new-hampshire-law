@@ -1,0 +1,11 @@
+## TITLE VIII PUBLIC DEFENSE AND VETERANS' AFFAIRS
+
+### Chapter 110-E MILITARY-CONNECTED STUDENTS
+
+#### Section 110-E:1
+
+Source. 2022, 310:2, eff. Aug. 30, 2022.
+
+#### Section 110-E:2
+
+Source. 2022, 310:2, eff. Aug. 30, 2022.
