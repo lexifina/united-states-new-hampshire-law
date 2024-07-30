@@ -1,0 +1,7 @@
+## TITLE XL AGRICULTURE, HORTICULTURE AND ANIMAL HUSBANDRY
+
+### Chapter 437-B COST OF CARE FUND
+
+#### Section 437-B:1
+
+Source. 2019, 346:300, eff. July 1, 2019. 2020, 37:98, eff. July 1, 2020. 2024, 38:1, eff. July 30, 2024.
