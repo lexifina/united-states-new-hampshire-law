@@ -1,0 +1,11 @@
+## TITLE III TOWNS, CITIES, VILLAGE DISTRICTS, AND UNINCORPORATED PLACES
+
+### Chapter 36-B INTERSTATE REGIONAL PLANNING COMPACT
+
+#### Section 36-B:1
+
+Source. 1969, 27:1, eff. May 3, 1969. 2003, 319:9, eff. July 1, 2003. 2004, 257:44, eff. July 1, 2004. 2017, 156:64, eff. July 1, 2017. 2021, 91:198, eff. July 1, 2021. 2025, 141:33, eff. July 1, 2025.
+
+#### Section 36-B:2
+
+Source. 1969, 27:1, eff. May 3, 1969.
