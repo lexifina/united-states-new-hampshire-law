@@ -1,0 +1,7 @@
+## TITLE XIII ALCOHOLIC BEVERAGES
+
+### Chapter 176-A ALCOHOL ABUSE PREVENTION AND TREATMENT FUND
+
+#### Section 176-A:1
+
+Source. 2000, 328:3. 2004, 126:1, 2. 2005, 77:1, eff. July 1, 2005 at 12:01 a.m. 2014, 18:3, eff. July 22, 2014. 2018, 342:14, eff. Dec. 31, 2018. 2019, 346:218, eff. July 1, 2019. 2023, 79:403, 408, I, eff. Dec. 31, 2023. 2025, 141:297, eff. July 1, 2025.
