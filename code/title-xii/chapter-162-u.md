@@ -1,0 +1,11 @@
+## TITLE XII PUBLIC SAFETY AND WELFARE
+
+### Chapter 162-U COOS COUNTY ESTABLISHED AS DISTRESSED PLACE-BASED ECONOMY
+
+#### Section 162-U:1
+
+Source. 2025, 141:330, eff. Aug. 26, 2025.
+
+#### Section 162-U:2
+
+Source. 2025, 141:330, eff. Aug. 26, 2025.
