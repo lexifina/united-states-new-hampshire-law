@@ -1,0 +1,15 @@
+## TITLE XXX OCCUPATIONS AND PROFESSIONS
+
+### Chapter 332-N PROHIBITING MEDICAL PROCEDURES AND TREATMENTS INTENDED TO ALTER A MINOR'S GENDER
+
+#### Section 332-N:1
+
+Source. 2025, 275:2, eff. Jan. 1, 2026.
+
+#### Section 332-N:2
+
+Source. 2025, 275:2, eff. Jan. 1, 2026.
+
+#### Section 332-N:3
+
+Source. 2025, 275:2, eff. Jan. 1, 2026.
