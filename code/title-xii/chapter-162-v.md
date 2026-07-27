@@ -1,0 +1,15 @@
+## TITLE XII PUBLIC SAFETY AND WELFARE
+
+### Chapter 162-V PROHIBITION ON PURCHASE OR ACQUISITION OF CERTAIN UNMANNED AIRCRAFT SYSTEMS
+
+#### Section 162-V:1
+
+Source. 2026, 95:1, eff. July 27, 2026.
+
+#### Section 162-V:2
+
+Source. 2026, 95:1, eff. July 27, 2026.
+
+#### Section 162-V:3
+
+Source. 2026, 95:1, eff. July 27, 2026.
