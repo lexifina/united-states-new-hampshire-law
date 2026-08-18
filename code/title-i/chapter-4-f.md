@@ -1,0 +1,7 @@
+## TITLE I THE STATE AND ITS GOVERNMENT
+
+### Chapter 4-F NEW HAMPSHIRE GEOGRAPHIC INFORMATION SYSTEM COMMITTEE
+
+#### Section 4-F:1
+
+Source. 2016, 73:2, eff. May 19, 2016; 162:3, eff. May 19, 2016 at 12:01 a.m. 2017, 156:37, LVII, 38, 64, eff. July 1, 2017. 2021, 91:198, eff. July 1, 2021. 2026, 190:1, eff. Aug. 18, 2026.
