@@ -1,0 +1,5 @@
+## TITLE XV EDUCATION
+
+### Chapter 188-A TECHNICAL INSTITUTES AND VOCATIONAL-TECHNICAL COLLEGES
+
+Chapter 188-A Repealed – Entire Chapter was repealed
