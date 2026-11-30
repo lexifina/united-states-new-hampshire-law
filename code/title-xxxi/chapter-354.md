@@ -1,0 +1,5 @@
+## TITLE XXXI TRADE AND COMMERCE
+
+### Chapter 354 DISCRIMINATION IN PLACES OF PUBLIC ACCOMMODATION
+
+Chapter 354 Repealed – Entire Chapter was repealed
