@@ -1,0 +1,5 @@
+## TITLE XXVII CORPORATIONS, ASSOCIATIONS, AND PROPRIETORS OF COMMON LANDS
+
+### Chapter 297 VOTING TRUSTS
+
+Chapter 297 Repealed – Entire Chapter was repealed
