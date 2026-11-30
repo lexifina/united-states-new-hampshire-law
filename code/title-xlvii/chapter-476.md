@@ -1,0 +1,15 @@
+## TITLE XLVII BOUNDARIES, FENCES AND COMMON FIELDS
+
+### Chapter 476 SPITE FENCES
+
+#### Section 476:1
+
+Source. 1887, 91:1. PS 143:28. PL 219:32. RL 269:32.
+
+#### Section 476:2
+
+Source. 1887, 91:2. PS 143:29. PL 219:33. RL 269:33.
+
+#### Section 476:3
+
+Source. 1887, 91:3. PS 143:30. PL 219:34. RL 269:34.
