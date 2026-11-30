@@ -1,0 +1,15 @@
+## TITLE LI COURTS
+
+### Chapter 495 STATEMENTS OUT OF COURT
+
+#### Section 495:1
+
+Source. 1874, 100:1. GL 211:9. PS 207:10. PL 319:9. RL 373:9.
+
+#### Section 495:2
+
+Source. 1874, 100:2. GL 211:10. PS 207:11. PL 319:10. RL 373:10.
+
+#### Section 495:3
+
+Source. 1874, 100:3. GL 211:11. PS 207:12. PL 319:11. RL 373:11.
