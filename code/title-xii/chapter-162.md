@@ -1,0 +1,5 @@
+## TITLE XII PUBLIC SAFETY AND WELFARE
+
+### Chapter 162 COUNCIL ON RESOURCES AND DEVELOPMENT
+
+Chapter 162 Repealed – Entire Chapter was repealed
