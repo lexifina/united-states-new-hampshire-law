@@ -1,0 +1,5 @@
+## TITLE VII SHERIFFS, CONSTABLES, AND POLICE OFFICERS
+
+### Chapter 106-K CRIMINAL JUSTICE INFORMATION SYSTEM
+
+Chapter 106-K Repealed – Entire Chapter was repealed
