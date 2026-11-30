@@ -1,0 +1,5 @@
+## TITLE I THE STATE AND ITS GOVERNMENT
+
+### Chapter 10-A BOARD OF INSTITUTIONS, CORRECTIONS AND HOSPITALS
+
+Chapter 10-A Repealed – Entire Chapter was repealed
