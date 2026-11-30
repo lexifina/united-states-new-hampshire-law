@@ -1,0 +1,5 @@
+## TITLE I THE STATE AND ITS GOVERNMENT
+
+### Chapter 21-T STATE PROCUREMENT POLICIES AND PROCEDURES
+
+Chapter 21-T Repealed – Entire Chapter was repealed
