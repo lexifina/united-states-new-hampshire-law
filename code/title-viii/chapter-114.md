@@ -1,0 +1,5 @@
+## TITLE VIII PUBLIC DEFENSE AND VETERANS' AFFAIRS
+
+### Chapter 114 WARTIME REGISTRATION OF ALIENS
+
+Chapter 114 Repealed – Entire Chapter was repealed
