@@ -1,0 +1,5 @@
+## TITLE VIII PUBLIC DEFENSE AND VETERANS' AFFAIRS
+
+### Chapter 108-A EMERGENCY INTERIM SUCCESSION ACT
+
+Chapter 108-A Repealed – Entire Chapter was repealed
