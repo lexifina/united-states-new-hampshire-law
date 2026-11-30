@@ -1,0 +1,5 @@
+## TITLE XII PUBLIC SAFETY AND WELFARE
+
+### Chapter 156 INSPECTORS OF BUILDINGS; APPROVAL OF BUILDING PLANS
+
+Chapter 156 Repealed – Entire Chapter was repealed
