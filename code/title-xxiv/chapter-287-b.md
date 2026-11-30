@@ -1,0 +1,5 @@
+## TITLE XXIV GAMES, AMUSEMENTS, AND ATHLETIC EXHIBITIONS
+
+### Chapter 287-B PROMOTIONAL GAMES
+
+Chapter 287-B Repealed – Entire Chapter was repealed
