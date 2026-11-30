@@ -1,0 +1,5 @@
+## TITLE XI HOSPITALS AND SANITARIA
+
+### Chapter 151-B EMERGENCY MEDICAL AND TRAUMA SERVICES
+
+Chapter 151-B Repealed – Entire Chapter was repealed
