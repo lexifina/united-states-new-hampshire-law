@@ -1,0 +1,5 @@
+## TITLE XXX OCCUPATIONS AND PROFESSIONS
+
+### Chapter 332-C SCHOOL OF VETERINARIAN MEDICINE
+
+Chapter 332-C Repealed – Entire Chapter was repealed
