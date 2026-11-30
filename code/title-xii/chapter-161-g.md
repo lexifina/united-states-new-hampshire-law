@@ -1,0 +1,5 @@
+## TITLE XII PUBLIC SAFETY AND WELFARE
+
+### Chapter 161-G REVOLVING LOAN FUND FOR NONPROFIT CHILD CARE PROVIDERS
+
+Chapter 161-G Repealed – Entire Chapter was repealed
