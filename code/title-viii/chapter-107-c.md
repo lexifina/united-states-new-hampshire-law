@@ -1,0 +1,5 @@
+## TITLE VIII PUBLIC DEFENSE AND VETERANS' AFFAIRS
+
+### Chapter 107-C EMERGENCY MANAGEMENT ACT
+
+Chapter 107-C Repealed – Entire Chapter was repealed
