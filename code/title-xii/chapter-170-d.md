@@ -1,0 +1,5 @@
+## TITLE XII PUBLIC SAFETY AND WELFARE
+
+### Chapter 170-D NEW HAMPSHIRE COMMISSION ON CHILDREN AND YOUTH
+
+Chapter 170-D Repealed – Entire Chapter was repealed
