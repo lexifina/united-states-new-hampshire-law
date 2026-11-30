@@ -1,0 +1,5 @@
+## TITLE XII PUBLIC SAFETY AND WELFARE
+
+### Chapter 162-D ACQUISITION AND DISPOSAL OF INDUSTRIAL FACILITIES
+
+Chapter 162-D Repealed – Entire Chapter was repealed
