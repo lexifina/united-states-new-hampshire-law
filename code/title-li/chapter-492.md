@@ -1,0 +1,15 @@
+## TITLE LI COURTS
+
+### Chapter 492 DISQUALIFICATION OF JUSTICES
+
+#### Section 492:1
+
+Source. RS 172:10. CS 181:28. 1855, 1659:23. GS 192:8. GL 211:8. PS 207:8. PL 319:8. RL 373:8.
+
+#### Section 492:2
+
+Source. 1881, 55:2. PS 207:13. PL 319:12. RL 373:12.
+
+#### Section 492:3
+
+Source. 1885, 1659:15. GS 192:7. GL 211:7. PS 207:7. PL 319:7. RL 373:7.
