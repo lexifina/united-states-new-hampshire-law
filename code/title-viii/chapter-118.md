@@ -1,0 +1,5 @@
+## TITLE VIII PUBLIC DEFENSE AND VETERANS' AFFAIRS
+
+### Chapter 118 REINSTATEMENT OF VETERANS' LICENSES
+
+Chapter 118 Repealed – Entire Chapter was repealed
