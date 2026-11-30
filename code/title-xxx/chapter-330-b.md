@@ -1,0 +1,5 @@
+## TITLE XXX OCCUPATIONS AND PROFESSIONS
+
+### Chapter 330-B LICENSED PASTORAL COUNSELORS
+
+Chapter 330-B Repealed – Entire Chapter was repealed
