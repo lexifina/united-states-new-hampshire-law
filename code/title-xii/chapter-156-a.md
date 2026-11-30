@@ -1,0 +1,5 @@
+## TITLE XII PUBLIC SAFETY AND WELFARE
+
+### Chapter 156-A ADOPTION OF BUILDING CODES BY REFERENCE
+
+Chapter 156-A Repealed – Entire Chapter was repealed
