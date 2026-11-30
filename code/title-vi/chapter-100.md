@@ -1,0 +1,5 @@
+## TITLE VI PUBLIC OFFICERS AND EMPLOYEES
+
+### Chapter 100 STATE EMPLOYEES' RETIREMENT SYSTEM
+
+Chapter 100 Repealed – Entire Chapter was repealed
