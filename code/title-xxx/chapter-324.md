@@ -1,0 +1,5 @@
+## TITLE XXX OCCUPATIONS AND PROFESSIONS
+
+### Chapter 324 LIVESTOCK DEALERS, AUCTIONS OR SALES RINGS
+
+Chapter 324 Repealed – Entire Chapter was repealed
