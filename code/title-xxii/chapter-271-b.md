@@ -1,0 +1,5 @@
+## TITLE XXII NAVIGATION; HARBORS; COAST SURVEY
+
+### Chapter 271-B SQUAM LAKES PUBLIC ACCESS TRUST PROGRAM
+
+Chapter 271-B Repealed – Entire Chapter was repealed
