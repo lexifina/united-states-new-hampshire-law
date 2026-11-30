@@ -1,0 +1,5 @@
+## TITLE VII SHERIFFS, CONSTABLES, AND POLICE OFFICERS
+
+### Chapter 105-A POLICE STANDARDS AND TRAINING
+
+Chapter 105-A Repealed – Entire Chapter was repealed
