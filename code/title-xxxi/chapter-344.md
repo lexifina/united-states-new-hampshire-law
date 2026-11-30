@@ -1,0 +1,5 @@
+## TITLE XXXI TRADE AND COMMERCE
+
+### Chapter 344 PURCHASE, SALE AND TRANSPORTATION OF POULTRY
+
+Chapter 344 Repealed – Entire Chapter was repealed
