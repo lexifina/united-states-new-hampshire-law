@@ -1,0 +1,5 @@
+## TITLE XII PUBLIC SAFETY AND WELFARE
+
+### Chapter 171 CARE AND EDUCATION OF MENTALLY DEFICIENT
+
+Chapter 171 Repealed – Entire Chapter was repealed
