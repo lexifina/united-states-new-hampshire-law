@@ -1,0 +1,5 @@
+## TITLE XL AGRICULTURE, HORTICULTURE AND ANIMAL HUSBANDRY
+
+### Chapter 433-B GINSENG PRODUCTION AND SALE
+
+Chapter 433-B Repealed – Entire Chapter was repealed
