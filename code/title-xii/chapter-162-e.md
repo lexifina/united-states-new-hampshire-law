@@ -1,0 +1,5 @@
+## TITLE XII PUBLIC SAFETY AND WELFARE
+
+### Chapter 162-E STATE OWNERSHIP OF INDUSTRIAL FACILITIES
+
+Chapter 162-E Repealed – Entire Chapter was repealed
