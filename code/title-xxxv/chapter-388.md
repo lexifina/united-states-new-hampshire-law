@@ -1,0 +1,5 @@
+## TITLE XXXV BANKS AND BANKING; LOAN ASSOCIATIONS; CREDIT UNIONS
+
+### Chapter 388 CONSOLIDATION OF BANKS
+
+Chapter 388 Repealed – Entire Chapter was repealed
