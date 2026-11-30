@@ -1,0 +1,15 @@
+## TITLE XXVII CORPORATIONS, ASSOCIATIONS, AND PROPRIETORS OF COMMON LANDS
+
+### Chapter 294-F NEW HAMPSHIRE THIRD-PARTY LITIGATION FUNDING TRANSPARENCY ACT
+
+#### Section 294-F:1
+
+Source. 2026, 226:1, eff. Jan. 1, 2027.
+
+#### Section 294-F:2
+
+Source. 2026, 226:1, eff. Jan. 1, 2027.
+
+#### Section 294-F:3
+
+Source. 2026, 226:1, eff. Jan. 1, 2027.
