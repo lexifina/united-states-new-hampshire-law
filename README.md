@@ -30,4 +30,4 @@ The author of a commit is the law that made the change, with an e-mail address t
 
 ## Limits
 
-1099 of the 1778 chapters listed in the title tables of contents are included (complete titles: LVII, LXI, LXIII, LXIV, XIII, XLIX, XLVII, XXIX, XXV). Left out: no capture since 2020 (379); no sections (300). Session laws and administrative rules are not included. There is no history before the dates above.
+1099 of the 1778 chapters listed in the title tables of contents are included (complete titles: LVII, LXI, LXIII, LXIV, XIII, XLIX, XLVII, XXIX, XXV). Left out: no capture since 2020 (379); no sections (300). Since 2026-11-30 it also holds session laws from 2016 (`session-laws/`) and administrative rules (`administrative-code/`). There is no history before the dates above.
