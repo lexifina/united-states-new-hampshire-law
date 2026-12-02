@@ -1,0 +1,5 @@
+## TITLE LVI PROBATE COURTS AND DECEDENTS' ESTATES
+
+### Chapter 564-D QUALIFIED DISPOSITIONS IN TRUST ACT
+
+Chapter 564-D Repealed – Entire Chapter was repealed
