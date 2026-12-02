@@ -1,0 +1,5 @@
+## TITLE LVIII PUBLIC JUSTICE
+
+### Chapter 590-A CRIMINAL LIABILITY FOR CONDUCT OF ANOTHER; COMPLICITY
+
+Chapter 590-A Repealed – Entire Chapter was repealed
