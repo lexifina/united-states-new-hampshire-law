@@ -1,0 +1,17 @@
+## TITLE LIX PROCEEDINGS IN CRIMINAL CASES
+
+### Chapter 593 FINGERPRINTING AND MEASURING
+
+#### Section 593:1
+
+Source. 1883, 5:1. PS 248:16. PL 362:16. RL 421:16.
+
+#### Section 593:2
+
+Source. 1907, 24:1. PL 362:17. RL 421:17.
+
+#### Section 593:3
+
+Source. 1915, 113:1. PL 362:18. RL 421:18.
+
+#### Section 593:4
