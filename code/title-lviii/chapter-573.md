@@ -1,0 +1,5 @@
+## TITLE LVIII PUBLIC JUSTICE
+
+### Chapter 573 OFFENSES AGAINST THE NATIONAL AND STATE FLAGS
+
+Chapter 573 Repealed – Entire Chapter was repealed
