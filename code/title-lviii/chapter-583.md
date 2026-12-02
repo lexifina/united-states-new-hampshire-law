@@ -1,0 +1,5 @@
+## TITLE LVIII PUBLIC JUSTICE
+
+### Chapter 583 BURGLARY AND BREAKING BUILDINGS; BURGLARS' TOOLS
+
+Chapter 583 Repealed – Entire Chapter was repealed
